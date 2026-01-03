@@ -1,0 +1,14 @@
+name = "fem"
+uuid = "c82eecbc-cf25-4c47-a0de-78f54d71e12e"
+version = "0.1.0"
+authors = ["tangxiangong <tangxiangong@gmail.com>"]
+
+[deps]
+Gridap = "56d4f2e9-7ea1-5844-9cf6-b9c51ca7ce8e"
+GridapGmsh = "3025c34a-b394-11e9-2a55-3fee550c04c8"
+Pluto = "c3e4b0f8-55cb-11ea-2926-15256bba5781"
+
+[compat]
+Gridap = "0.19.7"
+GridapGmsh = "0.7.3"
+Pluto = "0.20.21"
